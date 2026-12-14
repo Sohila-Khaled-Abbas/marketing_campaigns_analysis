@@ -71,7 +71,6 @@ def prepare_data(input_path: Path) -> pd.DataFrame:
     for column in (
         "campaign_id",
         "conversion_rate",
-        "acquisition_cost",
         "roi",
         "clicks",
         "impressions",
