@@ -1,102 +1,112 @@
-# Marketing Campaign Performance Analysis & Dashboard
+<div align="center">
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
-[![Power BI](https://img.shields.io/badge/Power%20BI-Enabled-orange.svg)](https://powerbi.microsoft.com/)
-[![Tableau](https://img.shields.io/badge/Tableau-Supported-blue.svg)](https://www.tableau.com/)
+# Marketing Campaign Analytics — Learning & ETL Project
 
-## 📋 Overview
+**A guided marketing-analytics case study with AI mentoring materials, Python preparation, and a PostgreSQL Bronze–Silver–Gold workflow.**
 
-This project provides a comprehensive mentoring prompt system for **Data Analysts** expanding into marketing analytics. It guides you through analyzing marketing campaign performance for Waffarha, focusing on actionable insights, interactive dashboards, and business storytelling. The system leverages AI mentoring (e.g., ChatGPT) with structured phases, code templates, and best practices.
+![Python](https://img.shields.io/badge/Python-Analytics-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Data%20Pipeline-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![License](https://img.shields.io/github/license/Sohila-Khaled-Abbas/marketing_campaigns_analysis?style=for-the-badge)
 
-**Key Features:**
+</div>
 
-- **6-Phase Mentoring Framework**: From project discovery to advanced techniques.
-- **AI-Assisted Development**: Socratic questioning and progressive disclosure.
-- **Multi-Tool Support**: Power BI, Tableau, Google Data Studio.
-- **Real-World Examples**: Interactive guides and troubleshooting.
-- **Production-Ready Outputs**: Dashboards, reports, and reproducible code.
+---
 
-## 🚀 Quick Start
+## Project overview
 
-1. **Clone or Download** the repository.
-2. **Review the Guides**:
-   - Start with [docs/quick_start_guide.md](docs/quick_start_guide.md) for an overview.
-   - Copy the main prompt from [docs/marketing_analysis_mentoring_prompt.md](docs/marketing_analysis_mentoring_prompt.md) to your AI tool.
-3. **Set Up Your Environment**:
-   - Install Python 3.8+ and required libraries (e.g., pandas, numpy).
-   - Download the dataset from Kaggle or use [data/raw/marketing_campaign_dataset.csv](data/raw/marketing_campaign_dataset.csv).
-4. **Begin Phase 1**: Follow [docs/prompt_implementation_guide.md](docs/prompt_implementation_guide.md) for step-by-step actions.
+This repository combines two related learning assets:
 
-## 📁 Project Structure
+1. A structured mentoring package for working through a marketing-campaign analytics case study, from business questions and data profiling to analysis, reporting, and interpretation.
+2. A starter analytics pipeline that loads campaign records into PostgreSQL, exposes a cleaned Silver view, and creates Gold-level aggregates for campaign, channel, and customer-segment analysis.
 
-```
-marketing_analysis/
-├── README.md                           # This file
-├── data/
-│   ├── processed/
-│   │   └── cleaned_marketing_campaign.csv  # Cleaned dataset
-│   └── raw/
-│       └── marketing_campaign_dataset.csv  # Raw Kaggle dataset
-├── docs/
-│   ├── example_interactions_guide.md       # Real-world AI interaction examples
-│   ├── marketing_analysis_mentoring_prompt.md  # Main AI mentoring prompt
-│   ├── prompt_implementation_guide.md      # Phase-by-phase implementation
-│   └── quick_start_guide.md                # Quick start overview
-├── images/
-│   └── pipeline.drawio                     # Pipeline diagram
-├── notebooks/
-│   ├── bronze_ingestion.ipynb              # Data ingestion notebook
-│   └── gold_layer.ipynb                    # Analysis notebook
-├── presentation/
-├── reports/
-│   └── message_bar/
-│       └── Icons/                          # Report assets
-│       └── theme/
-│           └── neon_lagoon_1920x1080.json  # Theme config
-├── scripts/
-│   ├── ingestion.py                        # Data ingestion script
-│   └── manipulation.py                     # Data manipulation script
-└── sql/
-    ├── bronze_layer.sql                    # Bronze layer queries
-    └── sliver_layer.sql                    # Silver layer queries
-```
+The Waffarha framing in some of the learning notes is an illustrative case-study context. This repository does not claim to be an official company engagement or a verified production marketing dashboard.
 
-## 📖 Phases & Workflow
+## What is included
 
-| Phase                  | Goal                       | Deliverables                   | Duration          |
-| ---------------------- | -------------------------- | ------------------------------ | ----------------- |
-| 1. Project Discovery   | Understand data & scope    | Data profile, 3 core questions | Week 1            |
-| 2. Core Analysis       | EDA, segmentation, stats   | Cleaned data, insights         | Week 2            |
-| 3. Dashboard Building  | Interactive visuals        | Power BI/Tableau dashboard     | Week 3            |
-| 4. Insights & Summary  | Actionable recommendations | Executive summary, slides      | Week 4            |
-| 5. Documentation       | Reproducibility            | Code, docs, README             | Ongoing           |
-| 6. Advanced Techniques | Cohort analysis, ML        | Enhanced models                | Optional (Week 8) |
+| Area | Files | Purpose |
+| --- | --- | --- |
+| Mentoring framework | docs/marketing_analysis_mentoring_prompt.md | Main guided analysis prompt |
+| Implementation guide | docs/prompt_implementation_guide.md | Phase-by-phase execution guide |
+| Quick start | docs/quick_start_guide.md | How to work through the materials |
+| Examples | docs/example_interactions_guide.md | Sample interactions and review patterns |
+| Data exploration | notebooks/ | Bronze ingestion and Gold analysis notebooks |
+| Python pipeline | scripts/ | PostgreSQL ingestion and Gold aggregations |
+| SQL layers | sql/ | Bronze table and Silver view definitions |
+| Data | data/raw/ and data/processed/ | Source and prepared campaign datasets |
+| Reporting assets | reports/ and images/ | Supporting report assets and visuals |
 
-For detailed actions, see [docs/prompt_implementation_guide.md](docs/prompt_implementation_guide.md).
+## Analytics workflow
 
-## 💡 Usage Examples
+    Campaign dataset
+          ↓
+    Bronze — raw campaign records
+          ↓
+    Silver — normalized fields and cleaned dimensions
+          ↓
+    Gold — campaign, channel, and segment aggregates
+          ↓
+    Analysis, dashboard design, and business interpretation
 
-- **AI Interaction**: Paste the prompt into ChatGPT and start with: "I'm in Phase 1. Here's my dataset info..."
-- **Code Snippet**: Use Python for EDA:
-  ```python
-  import pandas as pd
-  df = pd.read_csv('data/raw/marketing_campaign_dataset.csv')
-  print(df.head())
-  ```
-- **Dashboard Tip**: In Power BI, create a matrix for conversion rates with sample size filters (see [docs/example_interactions_guide.md](docs/example_interactions_guide.md)).
+## Run the PostgreSQL workflow
 
-## 🤝 Contributing
+### 1. Create a database and configure credentials
 
-1. Fork the repo.
-2. Create a feature branch.
-3. Submit a pull request with detailed changes.
-4. Follow the mentoring prompt for analysis contributions.
+Create a PostgreSQL database, then set the following environment variables in the shell where you will run the scripts:
 
-## 📄 License
+**Windows PowerShell**
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+    $env:POSTGRES_HOST = "localhost"
+    $env:POSTGRES_PORT = "5432"
+    $env:POSTGRES_DB = "your_database_name"
+    $env:POSTGRES_USER = "your_database_user"
+    $env:POSTGRES_PASSWORD = "your_database_password"
 
-## 📞 Support
+**macOS / Linux**
 
-For questions, reference the docs or simulate AI mentoring. Built for data analysts by data analyst. 🚀
+    export POSTGRES_HOST="localhost"
+    export POSTGRES_PORT="5432"
+    export POSTGRES_DB="your_database_name"
+    export POSTGRES_USER="your_database_user"
+    export POSTGRES_PASSWORD="your_database_password"
+
+Do not commit passwords, connection strings, or customer data to this repository.
+
+### 2. Create the Bronze table
+
+The SQL filename retains its original spelling:
+
+    psql -U your_database_user -d your_database_name -f sql/bronze._layer.sql
+
+### 3. Load the source data
+
+The default source file is data/raw/marketing_campaign_dataset.csv.
+
+    python -m pip install pandas sqlalchemy psycopg2-binary
+    python scripts/ingestion.py
+
+You can provide a different CSV location with the --input argument.
+
+### 4. Create the Silver view
+
+    psql -U your_database_user -d your_database_name -f sql/sliver_layer.sql
+
+The filename retains the existing “sliver” spelling for compatibility with the repository history.
+
+### 5. Build Gold aggregates
+
+    python scripts/manipulation.py
+
+The script creates campaign-, channel-, and segment-level aggregates in the marketing_gold schema.
+
+## Analytical considerations
+
+- Validate the meaning and scale of conversion rate, acquisition cost, and ROI before comparing KPIs.
+- A ratio with a zero denominator is undefined; the Python transformation preserves such results as null.
+- The ingestion script truncates and reloads the Bronze table inside a transaction. Use a dedicated learning database, not a shared production table.
+- The Gold tables are generated from the Silver view. Re-run the transformation after refreshing source records.
+- The repository contains learning materials and pipeline components; it does not include a deployed dashboard or a live marketing-data service.
+
+## License
+
+See the LICENSE file for the applicable terms.
